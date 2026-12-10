@@ -1,8 +1,8 @@
 # Baccarat Rouge 540: Write the Home Recipe
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![Gate](https://img.shields.io/badge/gate-1--1000_chars-green)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![make.fun](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/khaliefk/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/khaliefk/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
 Entry for make.fun bounty `u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670` (pot $2, deadline 2026-12-13T12:10:00Z). Target: top-10 placement (ranks 1-10 share the reward; rank 1 $0.60 down to rank 10 $0.06 per kit `competition.yaml`).
 
